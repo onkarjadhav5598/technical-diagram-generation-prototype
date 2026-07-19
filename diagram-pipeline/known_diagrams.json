@@ -1,0 +1,46 @@
+{
+  "osi model": {
+    "aliases": ["osi layers", "osi stack", "open systems interconnection"],
+    "component_count": 7,
+    "structure_type": "stacked_layers",
+    "requires_exact_labels": true,
+    "requires_exact_topology": false,
+    "bucket": "dsl_render",
+    "components": [
+      "Application",
+      "Presentation",
+      "Session",
+      "Transport",
+      "Network",
+      "Data Link",
+      "Physical"
+    ]
+  },
+  "water cycle": {
+    "aliases": ["hydrological cycle"],
+    "component_count": 4,
+    "structure_type": "cycle",
+    "requires_exact_labels": true,
+    "requires_exact_topology": true,
+    "bucket": "dsl_render",
+    "components": [
+      "Evaporation",
+      "Condensation",
+      "Precipitation",
+      "Collection"
+    ]
+  },
+  "client server flow": {
+    "aliases": ["client-server request", "client server request", "http request flow"],
+    "component_count": 3,
+    "structure_type": "sequence",
+    "requires_exact_labels": false,
+    "requires_exact_topology": true,
+    "bucket": "dsl_render",
+    "components": [
+      "Client",
+      "Server",
+      "Response"
+    ]
+  }
+}
